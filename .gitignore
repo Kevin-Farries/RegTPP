@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+p02_data/raw/aMelts/*/
+~$*.xlsx
+.DS_Store
